@@ -1,0 +1,7 @@
+Library/
+Logs/
+ProfilerCaptures/
+Temp/
+UserSettings/
+*.sln
+*.csproj
