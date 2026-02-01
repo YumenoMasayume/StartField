@@ -1,7 +1,12 @@
+.vs/
+.vscode/
+.idea/
 Library/
 Logs/
 ProfilerCaptures/
+obj/
 Temp/
 UserSettings/
+Assets/SceneDependencyCache/
 *.sln
 *.csproj
